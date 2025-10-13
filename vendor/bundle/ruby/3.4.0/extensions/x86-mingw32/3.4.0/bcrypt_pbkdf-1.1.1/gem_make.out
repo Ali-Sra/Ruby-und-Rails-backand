@@ -1,0 +1,23 @@
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/bcrypt_pbkdf-1.1.1/ext/mri
+C:/Ruby34/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/bcrypt_pbkdf-1.1.1/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-6bygc0 sitelibdir\=./.gem.20251005-25900-6bygc0 clean
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/bcrypt_pbkdf-1.1.1/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-6bygc0 sitelibdir\=./.gem.20251005-25900-6bygc0
+generating bcrypt_pbkdf_ext-i386-mingw32.def
+compiling bcrypt_pbkdf.c
+compiling bcrypt_pbkdf_ext.c
+compiling blowfish.c
+compiling explicit_bzero.c
+compiling hash_sha512.c
+linking shared-object bcrypt_pbkdf_ext.so
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/bcrypt_pbkdf-1.1.1/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-6bygc0 sitelibdir\=./.gem.20251005-25900-6bygc0 install
+/usr/bin/install -c -m 0755 bcrypt_pbkdf_ext.so ./.gem.20251005-25900-6bygc0
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/bcrypt_pbkdf-1.1.1/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-6bygc0 sitelibdir\=./.gem.20251005-25900-6bygc0 clean

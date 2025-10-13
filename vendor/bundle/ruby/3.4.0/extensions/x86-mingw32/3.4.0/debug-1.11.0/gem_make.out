@@ -1,0 +1,20 @@
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+C:/Ruby34/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-wz4ajm sitelibdir\=./.gem.20251005-25900-wz4ajm clean
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-wz4ajm sitelibdir\=./.gem.20251005-25900-wz4ajm
+generating debug-i386-mingw32.def
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-wz4ajm sitelibdir\=./.gem.20251005-25900-wz4ajm install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251005-25900-wz4ajm/debug
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-wz4ajm sitelibdir\=./.gem.20251005-25900-wz4ajm clean

@@ -1,0 +1,20 @@
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+C:/Ruby34/bin/ruby.exe extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-7y5jo3 sitelibdir\=./.gem.20251005-25900-7y5jo3 clean
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-7y5jo3 sitelibdir\=./.gem.20251005-25900-7y5jo3
+generating escape-i386-mingw32.def
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-7y5jo3 sitelibdir\=./.gem.20251005-25900-7y5jo3 install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20251005-25900-7y5jo3/erb
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-7y5jo3 sitelibdir\=./.gem.20251005-25900-7y5jo3 clean

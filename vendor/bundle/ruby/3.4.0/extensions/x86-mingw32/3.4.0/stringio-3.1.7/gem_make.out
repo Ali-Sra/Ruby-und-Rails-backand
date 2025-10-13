@@ -1,0 +1,20 @@
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+C:/Ruby34/bin/ruby.exe extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-4o2mdo sitelibdir\=./.gem.20251005-25900-4o2mdo clean
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-4o2mdo sitelibdir\=./.gem.20251005-25900-4o2mdo
+generating stringio-i386-mingw32.def
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-4o2mdo sitelibdir\=./.gem.20251005-25900-4o2mdo install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20251005-25900-4o2mdo
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-4o2mdo sitelibdir\=./.gem.20251005-25900-4o2mdo clean

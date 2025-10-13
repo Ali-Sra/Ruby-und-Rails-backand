@@ -1,0 +1,18 @@
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+C:/Ruby34/bin/ruby.exe extconf.rb
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-vwbicq sitelibdir\=./.gem.20251005-25900-vwbicq clean
+make: *** Keine Regel, um „clean“ zu erstellen.  Schluss.
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-vwbicq sitelibdir\=./.gem.20251005-25900-vwbicq
+make: Für das Ziel „all“ ist nichts zu tun.
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-vwbicq sitelibdir\=./.gem.20251005-25900-vwbicq install
+make: Für das Ziel „install“ ist nichts zu tun.
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-vwbicq sitelibdir\=./.gem.20251005-25900-vwbicq clean
+make: *** Keine Regel, um „clean“ zu erstellen.  Schluss.

@@ -1,0 +1,32 @@
+builddir="`pwd`"; cd libcharset && make all && make install-lib libdir="$builddir/lib" includedir="$builddir/lib"
+make[1]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset“ wird betreten
+cd lib && make all
+make[2]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/lib“ wird betreten
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./.. -I../include -O2 -g -fPIC  -Wall -DBUILDING_LIBCHARSET -DHAVE_CONFIG_H -c ./localcharset.c
+libtool: compile:  gcc -I. -I. -I.. -I./.. -I../include -O2 -g -fPIC -Wall -DBUILDING_LIBCHARSET -DHAVE_CONFIG_H -c ./localcharset.c -o localcharset.o
+/bin/sh ../libtool --mode=compile gcc -I. -I. -I.. -I./.. -I../include -O2 -g -fPIC  -Wall -DBUILDING_LIBCHARSET -DHAVE_CONFIG_H -c ./relocatable-stub.c
+libtool: compile:  gcc -I. -I. -I.. -I./.. -I../include -O2 -g -fPIC -Wall -DBUILDING_LIBCHARSET -DHAVE_CONFIG_H -c ./relocatable-stub.c -o relocatable-stub.o
+/bin/sh ../libtool --mode=link gcc  -O2 -g -fPIC  -o libcharset.la -rpath C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/libiconv/1.18/lib -version-info 1:0:0 -no-undefined localcharset.lo relocatable-stub.lo
+libtool: link: gcc-ar cr .libs/libcharset.a  localcharset.o relocatable-stub.o
+libtool: link: ranlib .libs/libcharset.a
+libtool: link: ( cd ".libs" && rm -f "libcharset.la" && cp -pR "../libcharset.la" "libcharset.la" )
+make[2]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/lib“ wird verlassen
+make[1]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset“ wird verlassen
+make[1]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset“ wird betreten
+cd lib && make all
+make[2]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/lib“ wird betreten
+make[2]: Für das Ziel „all“ ist nichts zu tun.
+make[2]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/lib“ wird verlassen
+cd lib && make install-lib libdir='/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/lib' includedir='/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/lib'
+make[2]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/lib“ wird betreten
+/bin/sh ../build-aux/mkinstalldirs /c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/lib
+mkdir -p -- - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/lib
+/bin/sh ../libtool --mode=install /usr/bin/install -c libcharset.la /c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/lib/libcharset.la
+Usage: /c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/libtool [OPTION]... [MODE-ARG]...
+Try 'libtool --help' for more information.
+libtool:   error: 'GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/lib/libcharset.la' is not a directory
+make[2]: *** [Makefile:67: install-lib] Fehler 1
+make[2]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset/lib“ wird verlassen
+make[1]: *** [Makefile:39: install-lib] Fehler 2
+make[1]: Verzeichnis „/c/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ext/nokogiri/tmp/i686-w64-mingw32/ports/libiconv/1.18/libiconv-1.18/libcharset“ wird verlassen
+make: *** [Makefile:41: lib/localcharset.h] Fehler 2

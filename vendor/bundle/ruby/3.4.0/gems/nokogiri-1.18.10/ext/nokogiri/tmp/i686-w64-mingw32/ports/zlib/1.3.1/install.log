@@ -1,0 +1,16 @@
+if [ "0" = "1" ]; then \
+	mkdir -p 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/bin'; \
+	cp -fp zlib1.dll 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/bin'; \
+	cp -fp libz.dll.a 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/lib'; \
+fi
+cp -fp zlib.h 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/include'
+cp -fp zconf.h 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/include'
+cp -fp libz.a 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/lib'
+sed \
+	-e 's|@prefix@|/usr/local|g' \
+	-e 's|@exec_prefix@|/usr/local|g' \
+	-e 's|@libdir@|C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/lib|g' \
+	-e 's|@sharedlibdir@|C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/lib|g' \
+	-e 's|@includedir@|C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/include|g' \
+	-e 's|@VERSION@|'`sed -n -e '/VERSION "/s/.*"\(.*\)".*/\1/p' zlib.h`'|g' \
+	zlib.pc.in > 'C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/nokogiri-1.18.10/ports/i386-mingw32/zlib/1.3.1/lib'/pkgconfig/zlib.pc

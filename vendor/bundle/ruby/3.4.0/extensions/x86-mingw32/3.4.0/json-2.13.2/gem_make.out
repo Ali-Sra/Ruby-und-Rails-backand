@@ -1,0 +1,25 @@
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/json-2.13.2/ext/json/ext/parser
+C:/Ruby34/bin/ruby.exe extconf.rb
+checking for rb_enc_interned_str() in ruby/encoding.h... yes
+checking for rb_hash_new_capa() in ruby.h... yes
+checking for rb_hash_bulk_insert() in ruby.h... yes
+checking for strnlen() in string.h... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+checking for cpuid.h... yes
+creating Makefile
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/json-2.13.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-i3q9sh sitelibdir\=./.gem.20251005-25900-i3q9sh clean
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/json-2.13.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-i3q9sh sitelibdir\=./.gem.20251005-25900-i3q9sh
+generating parser-i386-mingw32.def
+compiling parser.c
+linking shared-object json/ext/parser.so
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/json-2.13.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-i3q9sh sitelibdir\=./.gem.20251005-25900-i3q9sh install
+/usr/bin/install -c -m 0755 parser.so ./.gem.20251005-25900-i3q9sh/json/ext
+
+current directory: C:/Users/Teilnehmer/OneDrive - BBQ - Baumann Bildung und Qualifizierung GmbH/Desktop/my_app/vendor/bundle/ruby/3.4.0/gems/json-2.13.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20251005-25900-i3q9sh sitelibdir\=./.gem.20251005-25900-i3q9sh clean

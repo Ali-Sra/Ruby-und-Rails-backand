@@ -1,0 +1,2 @@
+Error: The pathname of the source tree may not contain space characters
+Try: 'configure --help' for options
